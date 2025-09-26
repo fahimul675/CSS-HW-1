@@ -1,0 +1,12 @@
+body{
+    background-color: rgb(218, 199, 214);
+}
+h1{
+    font-family: "Courier New", Courier, monospace;
+    color: rgb(56, 34, 255);
+}
+
+span{
+    font-size: 36px;
+    color:rgb(10, 187, 10) ;
+}
